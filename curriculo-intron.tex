@@ -1,0 +1,98 @@
+\documentclass[a4paper,10pt]{article}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% --- Layout Setup (Margens mínimas para manter conteúdo completo em 1 página) ---
+\geometry{left=1.0cm, top=0.8cm, right=1.0cm, bottom=0.8cm}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% --- Custom Colors and Styles ---
+\definecolor{primary}{RGB}{0, 0, 0}
+\titleformat{\section}{\large\bfseries\uppercase}{}{0pt}{}[\titlerule]
+\titlespacing{\section}{0pt}{6pt}{4pt}
+
+\titleformat{\subsection}{\small\bfseries}{}{0pt}{}
+\titlespacing{\subsection}{0pt}{4pt}{2pt}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=blue,
+}
+
+% --- Document Start ---
+\begin{document}
+
+% --- Header ---
+\begin{center}
+    {\huge \bfseries JOÃO VICTOR FERREIRA ABRÊU} \\
+    \vspace{2pt}
+    Serra, Espírito Santo, Brasil | (27) 98843-3686 | \href{mailto:joaovfabreu3@gmail.com}{joaovfabreu3@gmail.com} \\
+    GitHub: \href{https://github.com/chapuleta}{github.com/chapuleta}
+\end{center}
+
+\vspace{-5pt}
+
+% --- Professional Profile ---
+\section{Perfil Profissional}
+Estudante de \textbf{Engenharia de Controle e Automação} e Técnico em \textbf{Automação Industrial} pelo \textbf{IFES - Campus Serra}, com perfil voltado para a \textbf{resolução prática de problemas (troubleshooting)}. Possuo \textbf{Inglês técnico} (boa leitura e compreensão auditiva para manuais e documentação). Entusiasta da cultura \textbf{Maker}, busco evoluir meu perfil técnico prático para uma visão de engenharia aplicada, utilizando pesquisa independente e suporte de IA para superar desafios técnicos complexos.
+
+% --- Education ---
+\section{Formação Acadêmica}
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{Bacharelado em Engenharia de Controle e Automação} --- IFES - Campus Serra | Cursando (5º Período) | Previsão: Dezembro/2028
+    \item \textbf{Técnico em Automação Industrial} --- IFES - Campus Serra | Concluído em 2017
+\end{itemize}
+
+% --- Objective ---
+\section{Objetivo}
+Candidato à vaga de Estágio em Engenharia na \textbf{Intron Brasil}. Tenho forte interesse em atuar na manutenção, montagem de protótipos e calibração de equipamentos, buscando aprender com a prática do dia a dia da empresa.
+
+% --- Experience and Projects ---
+\section{Experiência e Projetos (Aprendizado na Prática)}
+
+\subsection{Manufatura Aditiva e Gestão de Laboratório}
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{LABMaker IFES:} Responsabilidade prática pela manutenção de impressoras 3D, organização de ferramentas e gestão do espaço físico.
+    \item \textbf{Otimização de Performance:} Domínio de parâmetros avançados no \textbf{Orca Slicer} e \textbf{Klipper} (\textit{pressure advance}, \textit{input shaping}, retração e compensações dimensionais).
+    \item \textbf{Troubleshooting e Firmware:} Reparo físico de \textbf{hotends}, nivelamento de eixos e troca de componentes eletrônicos através de diagnóstico prático. Instalação de \textbf{OpenWRT} em roteadores e \textbf{Klipper} em TV Boxes/Raspberry Pi.
+\end{itemize}
+
+\subsection{Desenvolvimento Eletrônico e Soluções IoT}
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{Webhook Coffee (Iniciativa Própria):} Sistema IoT (\textbf{ESP32}) integrado a uma \textbf{célula de carga (strain gauge)} para monitoramento de nível de café. Implementação de inspeção visual via \textbf{LEDs} e integração web (PIX dinâmico/Firebase). Notificações automáticas em desenvolvimento.
+    \item \textbf{Projetos Independentes e Autodidatismo:} Desenvolvimento de sistemas de rega automática com sensores de umidade. (Documentação e códigos disponíveis via \textbf{GitHub}).
+    \item \textbf{Iniciação Científica (Instrumentação):} Colaboração em equipe no desenvolvimento de traçador de curva IV e estação meteorológica. Experiência prática com: \textbf{RS485, Modbus, LoRa, I2C} e design de \textbf{PCBs}.
+\end{itemize}
+
+\subsection{\textbf{Visão Computacional e IA (Iniciação Científica)}}
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{Desenvolvimento de Conteúdo:} Atuação na criação de curso de visão computacional, com foco em arquitetura de redes neurais e framework \textbf{YOLO}.
+    \item \textbf{Aplicações Práticas:} Projetos distintos envolvendo a criação de \textbf{datasets} e treinamento de modelos para a detecção de furos e rasgos em um projeto piloto de correia transportadora e para o reconhecimento das faces de um dado (objeto físico) com alta precisão.
+\end{itemize}
+
+\subsection{Fabricação Digital e Prototipagem Eletromecânica}
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{Processos Industriais:} Experiência prática na operação de \textbf{CNC Router} (fresagem de placas de circuito impresso) e \textbf{Cortadora a Laser} para fabricação de componentes.
+    \item \textbf{Máquina de Solda Ponto (Projeto Próprio):} Construção de equipamento para montagem de packs de baterias de lítio integrando \textbf{ESP32, SSR, OLED} e encoder rotativo, com case projetada e impressa em 3D. Foco em rebobinamento manual e organização de fiação interna para sistemas compactos.
+\end{itemize}
+
+% --- Technical Skills ---
+\section{Competências Técnicas (Em Evolução)}
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{Eletrônica e Soldagem:} Soldagem de componentes eletrônicos em \textbf{PCBs}, montagem de painéis e \textbf{leitura de esquemas elétricos}.
+    \item \textbf{Abordagem Investigativa:} Capacidade de navegar por manuais técnicos, softwares de configuração e documentação para resolver problemas de comunicação industrial e redes.
+    \item \textbf{Fabricação e Oficina:} Operação básica de furadeira, \textbf{CNC Router} (fresagem de PCBs) e \textbf{Cortadora a Laser}.
+    \item \textbf{Software e Suporte:} Uso de \textbf{Git, GitHub} e suporte estratégico de \textbf{IA} para depuração de código e pesquisa técnica.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,102 @@
+\documentclass[a4paper,10pt]{article}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% --- Layout Setup ---
+\geometry{left=1.5cm, top=1.5cm, right=1.5cm, bottom=1.5cm}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% --- Custom Colors and Styles ---
+\definecolor{primary}{RGB}{0, 0, 0}
+\titleformat{\section}{\large\bfseries\uppercase}{}{0pt}{}[\titlerule]
+\titlespacing{\section}{0pt}{12pt}{8pt}
+
+\titleformat{\subsection}{\bfseries}{}{0pt}{}
+\titlespacing{\subsection}{0pt}{8pt}{4pt}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=blue,
+}
+
+% --- Document Start ---
+\begin{document}
+
+% --- Header ---
+{\huge \bfseries JOÃO VICTOR FERREIRA ABRÊU} \\
+Serra, Espírito Santo, Brasil \\
+{[Telefone]} | {[Email]} \\
+GitHub: \href{https://github.com/chapuleta}{github.com/chapuleta}
+
+\vspace{10pt}
+
+% --- Presentation ---
+\section{Apresentação}
+Estudante de Engenharia e Técnico em Automação Industrial com perfil investigativo e foco na resolução de problemas técnicos (\textit{troubleshooting}). Utilizo Inteligência Artificial como ferramenta de suporte para acelerar o aprendizado e a construção de protótipos funcionais. Entusiasta da cultura Maker e Linux, busco integrar hardware, software e mecânica para otimizar processos e recuperar equipamentos.
+
+% --- Objective ---
+\section{Objetivo}
+Candidato ao curso de formação profissional em Soldagem oferecido pela Vale, visando adquirir capacitação técnica especializada e contribuir com meu perfil prático para as demandas de manutenção e operação da unidade.
+
+% --- Featured Projects ---
+\section{Projetos em Destaque}
+
+\subsection{Integração IoT \& Cloud: Webhook Coffee (Automação de Doações)}
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item \textbf{Descrição:} Sistema para monitoramento e incentivo de uma ``vaquinha'' coletiva. O hardware (ESP32 + Célula de Carga) acompanha o nível da garrafa de café em tempo real.
+    \item \textbf{Destaque:} Implementação de uma interface web para geração de \textbf{PIX dinâmico} via API do Mercado Pago. Ao confirmar o pagamento, os dados são processados via Firebase e Vercel, atualizando instantaneamente o histórico de doadores no dashboard.
+    \item \textbf{Autodidatismo:} Projeto realizado de forma independente, utilizando IA para auxiliar na arquitetura de software e na integração de diferentes plataformas em nuvem.
+\end{itemize}
+
+\subsection{Sistemas Embarcados \& Upcycling: Servidor de Impressão (Klipper)}
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item \textbf{Recuperação de Hardware:} Conversão de uma \textbf{TV Box (chipset RK322x)} em um servidor Linux para controle remoto de impressoras 3D e 2D.
+    \item \textbf{Integração:} Uso de \textbf{Tailscale} para acesso remoto seguro e monitoramento via webcam. Adaptação de um tablet antigo via comandos ADB para atuar como interface gráfica dedicada.
+    \item \textbf{Colaboração Técnica:} Atualmente envolvido no projeto de replicação desta solução em impressoras do laboratório do IFES, utilizando placas com o mesmo hardware cedidas pela Receita Federal.
+\end{itemize}
+
+\subsection{Iniciação Científica (IFES): Eficiência Energética e Redes Industriais}
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item \textbf{Atuação:} Pesquisa focada em instrumentação para placas solares (acionamento de IGBTs para curto-circuito controlado).
+    \item \textbf{Resolução de Impasses:} Atuei na configuração de comunicação \textbf{Modbus} em dispositivos sem suporte direto do fabricante. Através de pesquisa em repositórios internacionais e análise comparativa de manuais técnicos, consegui habilitar o software de configuração, resolvendo um bloqueio técnico que impediria o avanço dos testes da equipe.
+\end{itemize}
+
+\subsection{Adaptação Eletromecânica: Máquina de Solda Ponto}
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item \textbf{Execução:} Adaptação de um projeto de soldagem por resistência utilizando transformadores de micro-ondas (MOT) reaproveitados.
+    \item \textbf{Habilidade Manual:} Confecção manual de cabos de alta bitola e terminais de cobre para suportar as correntes de solda necessárias.
+    \item \textbf{Controle:} Montagem estrutural com acionamento por pressão e controle de pulso de soldagem via Relé de Estado Sólido (SSR).
+\end{itemize}
+
+% --- Technical Skills ---
+\section{Competências Técnicas}
+\begin{itemize}[noitemsep]
+    \item \textbf{Ferramental e Oficina:} Operação de furadeira, serra, micro retífica e ferramentas manuais com foco em segurança e montagem estrutural.
+    \item \textbf{Manufatura e Manutenção 3D:} Experiência com fatiadores (Orca Slicer) e mecânica de impressoras (eixos CoreXY). Aplico metodologia de testes para entender a relação entre parâmetros técnicos e qualidade física das peças.
+    \item \textbf{Instrumentação:} Uso de Multímetro e Osciloscópio para análise de circuitos e diagnóstico de falhas.
+    \item \textbf{Apoio de IA:} Uso avançado de modelos de linguagem para pesquisa técnica, depuração de erros e suporte à geração de scripts.
+    \item \textbf{Inglês Técnico:} Capacidade de consulta a manuais, datasheets e documentação técnica internacional.
+\end{itemize}
+
+% --- Education ---
+\section{Formação Acadêmica}
+\begin{itemize}[noitemsep]
+    \item \textbf{Engenharia de Controle e Automação (Bacharelado)} \\
+    Instituto Federal do Espírito Santo (IFES) - Campus Serra | Cursando (5º Período) \\
+    Previsão de Conclusão: Julho/2028
+    
+    \item \textbf{Técnico em Automação Industrial} \\
+    Instituto Federal do Espírito Santo (IFES) - Campus Serra | Concluído em 2017
+\end{itemize}
+
+\end{document}
