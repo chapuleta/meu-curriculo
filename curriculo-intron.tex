@@ -10,18 +10,18 @@
 \usepackage{titlesec}
 \usepackage{xcolor}
 
-% --- Layout Setup ---
-\geometry{left=1.5cm, top=1.5cm, right=1.5cm, bottom=1.5cm}
+% --- Layout Setup (Ajustado para 1 página) ---
+\geometry{left=1.2cm, top=1.0cm, right=1.2cm, bottom=1.0cm}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 
 % --- Custom Colors and Styles ---
 \definecolor{primary}{RGB}{0, 0, 0}
 \titleformat{\section}{\large\bfseries\uppercase}{}{0pt}{}[\titlerule]
-\titlespacing{\section}{0pt}{12pt}{8pt}
+\titlespacing{\section}{0pt}{8pt}{4pt}
 
 \titleformat{\subsection}{\bfseries}{}{0pt}{}
-\titlespacing{\subsection}{0pt}{8pt}{4pt}
+\titlespacing{\subsection}{0pt}{4pt}{2pt}
 
 \hypersetup{
     colorlinks=true,
@@ -33,73 +33,63 @@
 \begin{document}
 
 % --- Header ---
-{\huge \bfseries JOÃO VICTOR FERREIRA ABRÊU} \\
-Serra, Espírito Santo, Brasil \\
-(27) 98843-3686 | \href{mailto:joaovfabreu3@gmail.com}{joaovfabreu3@gmail.com} \\
-GitHub: \href{https://github.com/chapuleta}{github.com/chapuleta}
+\begin{center}
+    {\huge \bfseries JOÃO VICTOR FERREIRA ABRÊU} \\
+    \vspace{4pt}
+    Serra, Espírito Santo, Brasil | (27) 98843-3686 | \href{mailto:joaovfabreu3@gmail.com}{joaovfabreu3@gmail.com} \\
+    GitHub: \href{https://github.com/chapuleta}{github.com/chapuleta}
+\end{center}
 
-\vspace{10pt}
+\vspace{5pt}
 
 % --- Professional Profile ---
 \section{Perfil Profissional}
-Estudante de \textbf{Engenharia de Controle e Automação} e Técnico em \textbf{Automação Industrial} pelo \textbf{IFES - Campus Serra}, com perfil voltado para a \textbf{resolução prática de problemas (troubleshooting)}. Minha principal característica é a capacidade de aprender novas tecnologias sob demanda para atingir resultados específicos. Entusiasta da cultura Maker, busco evoluir meu perfil técnico prático para uma visão de engenharia aplicada, utilizando pesquisa independente e suporte de IA para superar desafios técnicos complexos.
+Estudante de \textbf{Engenharia de Controle e Automação} e Técnico em \textbf{Automação Industrial} pelo \textbf{IFES - Campus Serra}, com perfil voltado para a \textbf{resolução prática de problemas (troubleshooting)}. Possuo \textbf{Inglês técnico} (boa leitura e compreensão auditiva para manuais e documentação). Entusiasta da cultura \textbf{Maker}, busco evoluir meu perfil técnico para uma visão de engenharia aplicada, utilizando pesquisa independente e suporte de IA para superar desafios técnicos complexos.
 
 % --- Education ---
 \section{Formação Acadêmica}
-\begin{itemize}[noitemsep]
-    \item \textbf{Bacharelado em Engenharia de Controle e Automação} \\
-    IFES - Campus Serra | Cursando (5º Período) | Previsão: Dezembro/2028
-    
-    \item \textbf{Técnico em Automação Industrial} \\
-    IFES - Campus Serra | Concluído em 2017
+\begin{itemize}[noitemsep, topsep=0pt]
+    \item \textbf{Bacharelado em Engenharia de Controle e Automação} --- IFES Serra | Cursando (5º Período) | Previsão: Dez/2028
+    \item \textbf{Técnico em Automação Industrial} --- IFES Serra | Concluído em 2017
 \end{itemize}
 
 % --- Objective ---
 \section{Objetivo}
-Candidato à vaga de \textbf{Estágio em Engenharia} na Intron Brasil. Tenho forte interesse em atuar na manutenção, montagem de protótipos e calibração de equipamentos, buscando aprender com a prática do dia a dia da empresa.
+Candidato à vaga de Estágio em Engenharia na \textbf{Intron Brasil}. Foco em atuar na manutenção, montagem de protótipos e calibração de equipamentos, aplicando o aprendizado prático no dia a dia da empresa.
 
 % --- Experience and Projects ---
 \section{Experiência e Projetos (Aprendizado na Prática)}
 
 \subsection{Manufatura Aditiva e Hardware}
-\begin{itemize}[noitemsep, topsep=0pt]
-    \item \textbf{Interesse em Calibração e Performance:} Experiência com impressora 3D própria e máquinas do laboratório do IFES. Foco em parâmetros avançados no \textbf{Orca Slicer} e \textbf{Klipper}, como: retração, compensações dimensionais, \textit{pressure advance} e \textit{input shaping}.
-    \item \textbf{Manutenção Prática:} Realização de manutenção física de hotends, nivelamento de eixos e troca de componentes eletrônicos através de diagnóstico prático.
-    \item \textbf{Firmware e Conectividade:} Substituição de firmwares originais por sistemas abertos, incluindo a instalação de \textbf{OpenWRT} em roteadores antigos e implementação de Klipper em TV Boxes (RK322x) e Raspberry Pi.
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{Gestão de Laboratório (LABMaker IFES):} Responsabilidade prática pela manutenção de impressoras 3D, organização de ferramentas e gestão do espaço físico.
+    \item \textbf{Performance e Calibração:} Domínio de parâmetros avançados no \textbf{Orca Slicer} e \textbf{Klipper} (\textit{pressure advance}, \textit{input shaping}, retração e compensações dimensionais).
+    \item \textbf{Manutenção e Firmware:} Reparo físico de \textbf{hotends}, nivelamento de eixos e troca de componentes eletrônicos. Experiência instalando \textbf{OpenWRT} em roteadores e \textbf{Klipper} em TV Boxes/Raspberry Pi.
 \end{itemize}
 
 \subsection{Eletrônica e IoT: Webhook Coffee \& Outros}
-\begin{itemize}[noitemsep, topsep=0pt]
-    \item \textbf{Webhook Coffee (Iniciativa Própria):} Sistema IoT (ESP32) para monitoramento de nível de café com balança de precisão. Implementei uma solução de \textbf{inspeção visual} via LEDs para indicação de nível e integração web para doações via PIX dinâmico (API Mercado Pago, Vercel e Firebase).
-    \item \textbf{Iniciação Científica (Instrumentação):} Colaboração em equipe no desenvolvimento de traçador de curva IV e estação meteorológica. Adquiri experiência prática com protocolos de comunicação e redes: \textbf{RS485, Modbus, LoRa, I2C} e design de PCBs.
-    \item \textbf{Projetos Independentes:} Desenvolvimento de sistemas de rega automática com sensores de umidade.
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{Webhook Coffee (Iniciativa Própria):} Sistema IoT (\textbf{ESP32}) com \textbf{célula de carga} para monitoramento de nível de café. Implementei inspeção visual via \textbf{LEDs} e integração web (PIX dinâmico/Firebase). Notificações automáticas em desenvolvimento.
+    \item \textbf{Fabricação Digital:} Operação de \textbf{CNC Router} para fresagem de \textbf{PCBs} e \textbf{Cortadora a Laser} para componentes.
+    \item \textbf{Iniciação Científica (Instrumentação):} Colaboração em traçador de curva IV e estação meteorológica. Experiência prática com: \textbf{RS485, Modbus, LoRa, I2C} e design de placas de circuito impresso.
 \end{itemize}
 
 \subsection{\textbf{Visão Computacional e IA (Iniciação Científica)}}
-\begin{itemize}[noitemsep, topsep=0pt]
-    \item \textbf{Desenvolvimento de Conteúdo:} Atuação na criação de curso de visão computacional, com foco em arquitetura de redes neurais e framework \textbf{YOLO}.
-    \item \textbf{Aplicações Práticas:} Projetos distintos envolvendo a criação de datasets e treinamento de modelos para detecção de falhas em correias transportadoras e reconhecimento de faces de um dado físico.
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{Desenvolvimento e Treino:} Criação de curso de visão computacional (\textbf{YOLO}) e treinamento de modelos para detecção de furos e rasgos em projeto piloto de correia transportadora e reconhecimento de faces de um dado físico.
 \end{itemize}
 
 \subsection{Adaptação Eletromecânica: Máquina de Solda Ponto}
-\begin{itemize}[noitemsep, topsep=0pt]
-    \item \textbf{Montagem e Integração:} Projeto para montagem de \textbf{packs de baterias de lítio} integrando ESP32, Relé de Estado Sólido (SSR), display OLED e encoder rotativo, com \textbf{case projetada e impressa em 3D}.
-    \item \textbf{Habilidade Manual:} Rebobinamento manual de transformador e confecção de cabos de alta bitola sob medida.
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{Montagem e Integração:} Construção de equipamento para montagem de packs de baterias de lítio integrando \textbf{ESP32, SSR, OLED} e case em 3D. Foco em rebobinamento manual e organização de fiação interna.
 \end{itemize}
 
 % --- Technical Skills ---
 \section{Competências Técnicas (Em Evolução)}
-\begin{itemize}[noitemsep]
-    \item \textbf{Eletrônica e Soldagem:} Soldagem de componentes eletrônicos em PCBs e montagem de painéis.
-    \item \textbf{Abordagem Investigativa:} Capacidade de navegar por manuais técnicos, softwares de configuração e documentação para resolver problemas de comunicação industrial e redes.
-    \item \textbf{Ferramental:} Operação básica de furadeira e ferramentas manuais para montagens estruturais.
-    \item \textbf{Suporte de IA:} Uso estratégico de modelos de linguagem para depuração de código e pesquisa técnica.
-\end{itemize}
-
-% --- Additional Info ---
-\section{Informações Adicionais}
-\begin{itemize}[noitemsep]
-    \item \textbf{Inglês:} Boa capacidade de leitura técnica e compreensão auditiva; apto a consultar manuais e documentação internacional.
+\begin{itemize}[noitemsep, topsep=0pt, leftmargin=*]
+    \item \textbf{Eletrônica e Soldagem:} Soldagem de componentes em \textbf{PCBs}, montagem de painéis e leitura de esquemas elétricos.
+    \item \textbf{Abordagem Investigativa:} Resolução de problemas de comunicação industrial e redes através de manuais e documentação.
+    \item \textbf{Ferramental e Software:} Operação de furadeira e ferramentas manuais. Uso de \textbf{Git/GitHub} e suporte de \textbf{IA}.
 \end{itemize}
 
 \end{document}
